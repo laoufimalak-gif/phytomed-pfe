@@ -6,7 +6,19 @@ st.set_page_config(
     page_icon="🌿",
     layout="wide",
 )
-
+st.markdown(
+    """
+    <style>
+    [data-testid="stAppViewContainer"] {
+        background-color: #f4f8f5;
+    }
+    [data-testid="stSidebar"] {
+        background-color: #e6f0ea;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 # =====================================================================
 # 1. CLASSES THÉRAPEUTIQUES
 # =====================================================================
